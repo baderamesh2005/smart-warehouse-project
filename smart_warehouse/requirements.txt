@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+thefuzz
+python-Levenshtein
+faker
+streamlit
+plotly
+prophet
+mysql-connector-python
+sqlalchemy

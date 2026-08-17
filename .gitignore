@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Database
+warehouse_demo.db
+*.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
